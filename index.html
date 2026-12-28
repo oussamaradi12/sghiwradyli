@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#190d19" />
+  <title>For Basmati ♡</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="landing-page">
+  <div class="ambient-glow"></div>
+  <div class="grain"></div>
+  <div id="particles" aria-hidden="true"></div>
+  <button id="mute" aria-label="تشغيل أو إيقاف الموسيقى">🔇</button>
+  <audio id="backgroundMusic" src="music.mp3" loop preload="auto"></audio>
+
+  <main class="landing-shell">
+    <div class="eyebrow"><span class="eyebrow-line"></span> A LITTLE SOMETHING FOR YOU <span class="eyebrow-line"></span></div>
+    <h1 class="hero-title">For <em>Basmati</em><span class="title-heart">♡</span></h1>
+    <p class="hero-subtitle">Some feelings are too beautiful to leave unspoken.</p>
+
+    <section class="bouquet-stage" aria-label="A realistic rose bouquet with a tiny crescent moon illustration">
+      <div class="moon-halo"></div>
+      <svg class="couple-moon" viewBox="0 0 240 190" role="img" aria-label="Two people holding hands on a crescent moon">
+        <defs>
+          <linearGradient id="moonGradient" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#ffe7b5"/><stop offset="100%" stop-color="#d69aa9"/>
+          </linearGradient>
+        </defs>
+        <path d="M159 19 C104 22 74 67 87 113 C99 157 146 178 184 151 C146 157 112 127 110 91 C108 56 129 31 159 19Z" fill="url(#moonGradient)" opacity=".95"/>
+        <path d="M93 133 Q129 157 172 143" fill="none" stroke="#f8d8ba" stroke-width="3" stroke-linecap="round"/>
+        <g fill="#241527">
+          <circle cx="119" cy="91" r="9"/><circle cx="143" cy="85" r="9"/>
+          <path d="M108 101 Q118 96 128 103 L134 133 L105 133Z"/>
+          <path d="M135 95 Q146 92 153 102 L160 132 L132 132Z"/>
+        </g>
+        <path d="M126 108 Q134 102 140 105" fill="none" stroke="#f7d4c5" stroke-width="3" stroke-linecap="round"/>
+        <path d="M111 131 L102 145 M128 131 L137 145 M140 130 L134 145 M157 130 L166 143" stroke="#241527" stroke-width="7" stroke-linecap="round"/>
+        <path d="M126 107 Q132 103 138 106" fill="none" stroke="#f6c7bb" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="187" cy="48" r="2" fill="#ffe7b5"/><circle cx="71" cy="70" r="2" fill="#ffe7b5"/>
+      </svg>
+
+      <div class="real-bouquet-wrap">
+        <img class="real-bouquet" src="real-rose-bouquet.png" alt="A realistic bouquet of pink and blush roses" />
+        <div class="bouquet-dedication">Sghiwra Dyali <span>♡</span></div>
+      </div>
+      <div class="sparkle s1">✦</div><div class="sparkle s2">✧</div><div class="sparkle s3">✦</div>
+    </section>
+
+    <div class="intro-note" id="introNote">
+      <span class="note-rule"></span>
+      <span>A bouquet, with a little piece of my heart.</span>
+      <span class="note-rule"></span>
+    </div>
+
+    <section class="question-card" id="questionCard" aria-hidden="true">
+      <p class="question-kicker">ONE LITTLE QUESTION</p>
+      <h2>Will you forgive me, <em>Basmati</em>?</h2>
+      <p class="question-caption">I made this with all my heart.</p>
+      <div class="answer-area" id="answerArea">
+        <button class="yes-button" id="yesButton">YES <span>♡</span></button>
+        <button class="no-button" id="noButton">NO</button>
+      </div>
+      <p class="tiny-whisper" id="whisper">I hope you'll say yes…</p>
+    </section>
+
+    <footer class="landing-footer">MADE WITH LOVE, JUST FOR YOU <span>♡</span></footer>
+  </main>
+  <script src="music.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
